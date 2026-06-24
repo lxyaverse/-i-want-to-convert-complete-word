@@ -1,2 +1,0 @@
-[tool.vercel]
-entrypoint = "i-want-to-convert-complete-word.web_app:app"
