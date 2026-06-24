@@ -1,2 +1,11 @@
+[project]
+name = "i-want-to-convert-complete-word"
+version = "0.1.0"
+dependencies = [
+    "python-docx>=1.1.0",
+    "Flask>=3.0.0",
+    "gunicorn>=22.0.0"
+]
+
 [tool.vercel]
 entrypoint = "i-want-to-convert-complete-word.web_app:app"
