@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "i-want-to-convert-complete-word/web_app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "i-want-to-convert-complete-word/web_app.py"
+    }
+  ]
+}

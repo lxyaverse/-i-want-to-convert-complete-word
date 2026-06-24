@@ -11,8 +11,8 @@ from word_topic_extractor import content_table_entries, extract_topics
 
 
 BASE_DIR = Path(__file__).resolve().parent
-UPLOAD_DIR = BASE_DIR / "work" / "web_uploads"
-OUTPUT_DIR = BASE_DIR / "outputs" / "web_exports"
+UPLOAD_DIR = Path("/tmp/web_uploads")
+OUTPUT_DIR = Path("/tmp/web_exports")
 ALLOWED_EXTENSIONS = {".docx"}
 
 
