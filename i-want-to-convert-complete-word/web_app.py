@@ -1,7 +1,11 @@
 import os
 import re
+import sys
 import uuid
 from pathlib import Path
+
+# Add the directory containing web_app.py to sys.path so local imports work on Vercel
+sys.path.append(str(Path(__file__).resolve().parent))
 
 from docx import Document
 from flask import Flask, abort, flash, redirect, render_template, request, send_file, url_for
